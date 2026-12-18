@@ -1,0 +1,68 @@
+{
+  "schema": "systema.contract-rehearsal.v1",
+  "chain": "World Chain Sepolia",
+  "chainId": 4801,
+  "sourceCommit": "9c9128225fcf63a7464da36420403c4033036b70",
+  "contracts": {
+    "checkpointV2": "0x8b0e3A11a8A780270460bD803aCae6Bb9c310EAa",
+    "moltenV2": "0x97197F23F5d89A09fCB77F4831BB0FA54183A98B",
+    "ingotV2": "0xe64e9Aed7b2a34d46c4f51dBdd4047500dAa870D"
+  },
+  "domain": {
+    "recordGenesisHash": "8e6464aee7a9f9a0219618e41ac1f95574fe65657d50f3d9aca6d4672787f3c7",
+    "bedrockManifestHash": "21bb3651d49037d899bc380acdb0fe7517c96dd7646f7bd91fa979ff6e9671b3",
+    "baseURI": "https://staging.quartermachines.website/api/ingot/manifest/"
+  },
+  "deploymentTransactions": [
+    "0x90e7ba68cc249701a09708dfb9080bd466605ba20f87b40d08ec919f224a0b82",
+    "0x99b11b4926588324e285b6a3880a3afc366d6267f7971e1b6d5f025e6aa45ac6",
+    "0x689891fd007cce74a27d88db0036d5e8e3345e7f52efa863c10e2731a67237b5",
+    "0x9f4267f0ca82e456613d910c4eb052fa329686e4d4dc5427da526e9f4824da37",
+    "0x2ef1c082b3af454d51211b77820297257b010cd87da590e125bf6bdae689d24c",
+    "0x2f3999529b1c6729c71179c96002db00d0fc8b73898fff970e8e11eaf3575a44"
+  ],
+  "rehearsalTransactions": {
+    "fundPoster": "0x370dcd1ddc7e341d51aaca1a7dbc4ce7c446c4e09a2447da012a73d58fe6d510",
+    "checkpoint": "0x065c093bd75a9e8c254d654b76a4435b7315822577edf923411eaede1a50c17d",
+    "openSmelter": "0xa16fbe4c1638127c6b0b0dbe76e5061c80c47d94576bffd7203cd15bae7b0c5f",
+    "smelt": "0x4e41e4c8fbffbeb763854c6e1fe5e3c8b326541e83d2495ee8354abf20ba32c1",
+    "closeSmelter": "0xa8257ba2f825804987fd3e99f9722bfc4e26b1010773766d364a5e37ccaa8a24"
+  },
+  "pin": {
+    "v": 2,
+    "stateHashV": 2,
+    "seq": 114699,
+    "stateHash": "6f881c2b27c1f17ef30a792867cd89b3e581c2772dfac348e0fdec436ec6d4a2",
+    "logHash": "7d5e196bdfe84c3fcaeeb9c6fcf86434d4dae3f20af1558451c7f53f73ba85c0",
+    "codeHash": "507cad2ef7c810411d7efdf6282c1bf69fe8e724f16af52f6492cd52ffb6db1a",
+    "digest": "71be5798cd69c0be26b132a7aa9adb62887da2109127122abb2390ce0b0bba58",
+    "recipe": "sha256(stateHash|logHash|seq)"
+  },
+  "ingot": {
+    "serial": 11,
+    "owner": "0x5Dd53bdEAD16981e3C69ef2aA544d60748592689",
+    "eventSeq": 114160,
+    "eventHash": "4e48c9b9c8ce2164c1a578b1121a8e432538662b2490a4fd06da518ee32baa92",
+    "manifestHash": "2879875b8bb7df2f14154b4c5575d2ff4fe96d4f303c58401419faf457f75335",
+    "rulesetHash": "507cad2ef7c810411d7efdf6282c1bf69fe8e724f16af52f6492cd52ffb6db1a",
+    "consumedBase": "200000000",
+    "yieldBase": "100000000",
+    "drossBase": "100000000",
+    "pinSeq": 114699,
+    "pinDigest": "71be5798cd69c0be26b132a7aa9adb62887da2109127122abb2390ce0b0bba58",
+    "sourceId": "fe49e3c876c3c4c917e906a26f87348422edc0406dcf0f64c97a7f580e486e6f"
+  },
+  "terminalState": {
+    "smelter": "0x0000000000000000000000000000000000000000",
+    "moltenOwner": "0x0000000000000000000000000000000000000000",
+    "moltenSupply": "0",
+    "token11Exists": true,
+    "appStatusUnchanged": "SMELTED"
+  },
+  "sourceVerification": {
+    "provider": "Sourcify",
+    "checkpointV2": "exact_match",
+    "moltenV2": "exact_match",
+    "ingotV2": "exact_match"
+  }
+}
